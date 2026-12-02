@@ -8,4 +8,4 @@
 - [tqdm](https://github.com/mohsenet/python_adv/tree/main/codes/tqdm)
 - [toon](https://github.com/mohsenet/python_adv/tree/main/codes/toon)
 - [os](https://github.com/mohsenet/python_adv/tree/main/codes/os)
-
+- [others](https://github.com/mohsenet/python_adv/tree/main/codes/others)
